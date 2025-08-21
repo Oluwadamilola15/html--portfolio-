@@ -1,0 +1,357 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#intro {
+    width: 100%;
+    max-width: 1200px;
+    padding-top: 50px;
+    margin: 20px auto;
+    font-family: "poppins", sans-serif;
+    font-weight: 500;
+    line-height: 1.5em;
+    min-height: 400px;
+}
+.intro-text {
+    text-align: center;
+    margin: 10px auto;
+    margin-bottom: 50px;
+}
+.about-us { 
+    color: #7d6456;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 5px;
+}
+.heading {
+    font-size: 50px;
+    font-family: 'PT Serif';
+    color: #333;
+    line-height: 1.5em;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.body {
+    background-color: #fff9f3;
+
+}
+.portfolio {
+    display: flex;
+    padding-top: 65px;
+    padding-bottom: 65px;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap: 20px;
+    margin-bottom: 50px;
+}
+.ceo-image {
+    width: 750px; 
+}
+.head {
+    font-family: 'PT serif';
+    color: #333;
+    font-size:30px;
+    margin-top: 0;
+    margin-bottom: 30px;
+    line-height: 1.5em;
+    font-weight: 700;
+}
+.quote {
+    font-family: "Poppins", sans-serif;
+  font-weight: 400;
+    line-height: 1.5em;
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-weight: 700;
+    font-size: 17px;
+}
+.text {
+    font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+    font-size: 16px;
+    line-height: 1.5em;
+}
+.portfolio-text {
+    padding-right: 100px;
+    padding-left: 20px;
+}
+.brand-story {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    padding-left: 42px;
+    padding-right: 10px;
+    gap: 20px;
+    margin-top: 0;
+    margin-bottom: 60px;
+}
+.coffee-image {
+    width: 800px;
+}
+.brand-text {
+    padding-right: 45px;
+}
+.head2 {
+    font-family: 'PT serif';
+    color: #333;
+    font-size:30px;
+    margin-top: 0;
+    margin-bottom: 30px;
+    line-height: 1.5em;
+    font-weight: 700;
+}
+.story-paragraph {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 17px;
+    line-height: 1.5em;
+}
+.brand-mission {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap: 20px;
+    margin-bottom: 50px;
+}
+.cover-image {
+    width: 700px;
+}
+.mission-text {
+    padding-right: 100px;
+    padding-left: 40px;
+}
+.head3 {
+font-family: 'PT serif';
+    color: #333;
+    font-size:30px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    line-height: 1.5em;
+    font-weight: 700;
+}
+.mission-paragraph {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 17px;
+    line-height: 1.5em;
+}
+#product-section {
+    max-width: 100%;
+    margin: 20px;
+    font-family: "poppins", sans-serif;
+    font-weight: 500;
+    line-height: 1.5em;
+    min-height: 200px;
+    margin-left: 50px;
+}
+.product-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.product-features {
+    padding: 0 150px;
+}
+.product-feature-one {
+    display: flex;
+    align-items: center;
+    gap: 90px;
+    margin-bottom: 70px;
+}
+.product-feature-two {
+    display: flex;
+    align-items: center;
+    gap: 90px;
+    margin-bottom: 70px;
+}
+.product-feature-three {
+    display: flex;
+    align-items: center;
+    gap: 95px;
+    margin-bottom: 70px;
+}
+.product-head {
+    font-family: 'PT serif';
+    color: #333;
+    font-size:30px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    line-height: 1.5em;
+    font-weight: 700;
+}
+.product-text {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 17px;
+    line-height: 1.5em;
+}
+button {
+    background-color: #7d6456;
+    color: #fff;
+    border: 0;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    padding: 15px 35px;
+    line-height: 1.5em;
+}
+#information-section {
+    background-image: url(assets/images/background\ image.webp);
+    width: 100%;
+    max-width: 1200px;
+    padding-top: 75px;
+    padding-bottom: 75px;
+    margin: 20px auto;
+    font-family: "poppins", sans-serif;
+    font-weight: 500;
+    line-height: 1.5em;
+    min-height: 50px;
+}
+.product-information-text {
+    text-align: center;
+    color: #fff;
+}
+.information-head {
+    font-family: 'PT serif';
+    font-size:30px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    line-height: 1.5em;
+    font-weight: 700;
+}
+.information-text {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 16px;
+    line-height: 1.5em;
+    margin-bottom: 40px;
+}
+.your-email {
+    width: 400px;
+      border: 2.5px solid #2d2d2d;
+    padding: 8px;
+    background-color: #fff;
+    color: #000;
+}
+.button {
+     background-color: #5d6b82;
+     padding: 10px 20px;
+}
+.information-entry {
+    display: flex;
+    justify-content: center;
+}
+
+
+@media (max-width:768px) {
+    .ceo-image {
+        width: 100%
+    }
+    #intro {
+        max-width: 99%;
+        min-height: 200px;
+    }
+    .portfolio {
+        flex-direction: column;
+        margin-bottom: 0;
+    }
+    .portfolio-text{
+        padding-left: 5px;
+        padding-right: 20px;
+    }
+    .brand-story {
+        flex-direction: column-reverse;
+        margin-bottom: 30px;
+        padding: 0;
+    }
+    .coffee-image {
+       width: 100%;
+    }
+    .brand-mission {
+        flex-direction: column;
+        margin-bottom: 30px;
+    }
+    .cover-image {
+        width: 100%;
+    }
+    .brand-text {
+        padding-left: 5px;
+        padding-right: 20px;
+    }
+    .mission-text {
+        padding-left: 5px;
+        padding-right: 20px;
+    }
+    #product-section {
+        margin-top: 60px;
+        margin-left: 8px;
+    }
+    .product-image {
+        width: 100%;
+    }
+    .product-section {
+        flex-direction: column;
+    }
+    .product-features {
+        padding-left: 5px;
+        padding-right: 20px;
+        margin-top: 30px;
+    }
+    .product-feature-one,.product-feature-two,.product-feature-three {
+        flex-direction: column;
+        gap: 0;
+        align-items: unset;
+    }
+    .product-feature-image {
+        width: 20px;
+    }
+    button {
+        width: 100%;
+    }
+    #information-section {
+        min-height: 50px;
+    }
+    .information-entry {
+        margin: 0;
+    }
+    .your-email {
+        width: 200px;
+        margin-left: 10px;
+    }
+}
+ @media (min-width:768px) and (max-width:1024px) {
+    .portfolio {
+        max-width: 100%;
+    }
+    .ceo-image {
+        width: 450px;
+    }
+    .coffee-image {
+        width: 450px;
+    }
+    .cover-image {
+        width: 450px;
+    }
+    .product-features {
+        max-width: 100%;
+        padding: 0;
+    }
+    .product-section {
+        flex-direction: column;
+    }
+    #back-to-shop {
+        text-align: center;
+    }
+    
+ }
